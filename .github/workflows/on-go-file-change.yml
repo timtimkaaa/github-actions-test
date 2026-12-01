@@ -1,0 +1,17 @@
+
+name : CI on go file change
+
+on: 
+  push:
+    branches: [main]
+    paths:
+      - "**/*.go"
+      - "go.mod"
+      - "go.sum"
+
+jobs:
+  test:
+    runs-on: ubuntu-talest
+    steps: 
+      - uses: actions/checkout@v4
+      - run: echo "Go files changed - running tests"
