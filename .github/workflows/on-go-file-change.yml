@@ -1,17 +1,16 @@
+name: On change go files
 
-name : CI on go file change
-
-on: 
+on:
   push:
     branches: [main]
-    paths:
+    paths: 
       - "**/*.go"
       - "go.mod"
       - "go.sum"
 
 jobs:
   test:
-    runs-on: ubuntu-talest
-    steps: 
+    runs-on: ubuntu-latest
+    steps:
       - uses: actions/checkout@v4
-      - run: echo "Go files changed - running tests"
+      - run: echo "Go files changed. Running tests"

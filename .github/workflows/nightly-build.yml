@@ -10,5 +10,5 @@ jobs:
   nightly-build:
     runs-on: uvuntu:latest
     steps:
-      uses: actions/checkout@v4
-      run: echo "updating now"
+      - uses: actions/checkout@v4
+      - run: echo "updating now"
